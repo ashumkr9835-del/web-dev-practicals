@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashum Kumar - Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Ashum Kumar</h1>
+        <nav>
+            <a href="#intro">Intro</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="intro" class="card">
+        <h2>Introduction</h2>
+        <p>I am Ashum Kumar, a B.Tech CSE student (ERP: RU-26-02959) passionate about web development and Python programming.</p>
+    </section>
+
+    <section id="skills" class="card">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML5 &amp; Semantic Markup</li>
+            <li>CSS3 (Flexbox, Grid, Responsive Design)</li>
+            <li>JavaScript (DOM Manipulation &amp; Events)</li>
+            <li>Python &amp; Pygame</li>
+        </ul>
+    </section>
+
+    <section id="projects" class="card">
+        <h2>Projects</h2>
+        <ul>
+            <li><strong>Catch the Falling Objects:</strong> Python Pygame project on GitHub.</li>
+            <li><strong>Student Marks Calculator:</strong> Interactive JavaScript web app.</li>
+            <li><strong>Product Showcase Store:</strong> Responsive CSS Grid layout.</li>
+        </ul>
+    </section>
+
+    <section id="contact" class="card">
+        <h2>Contact Information</h2>
+        <p>GitHub: <a href="https://github.com/ashumkr9835-del" target="_blank" rel="noopener noreferrer">github.com/ashumkr9835-del</a></p>
+        <p>Email: <a href="mailto:ashumkumar@example.com">ashumkumar@example.com</a></p>
+        <button id="greetBtn">Say Hello</button>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Ashum Kumar. Deployed on Netlify / Vercel.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
