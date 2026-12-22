@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechFest 2026 - College Fest</title>
+</head>
+<body>
+
+    <header>
+        <h1>Rungta TechFest 2026</h1>
+        <p>Annual Cultural &amp; Technical Festival</p>
+        <nav>
+            <a href="#about">About</a> |
+            <a href="#gallery">Gallery</a> |
+            <a href="#media">Promo Media</a> |
+            <a href="#schedule">Schedule</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About the Fest</h2>
+            <p>Welcome to Rungta TechFest 2026! A two-day celebration of technology, coding competitions, robotics, music, and cultural performances.</p>
+        </section>
+
+        <section id="gallery">
+            <h2>Event Gallery</h2>
+            <figure>
+                <img src="https://via.placeholder.com/250x150?text=Coding+Hackathon" alt="Students participating in coding hackathon" width="250" height="150">
+                <img src="https://via.placeholder.com/250x150?text=Robotics+Expo" alt="Robotics exhibition showcase" width="250" height="150">
+                <img src="https://via.placeholder.com/250x150?text=Cultural+Night" alt="Stage performance during cultural night" width="250" height="150">
+                <figcaption>Highlights from previous fest editions.</figcaption>
+            </figure>
+        </section>
+
+        <section id="media">
+            <h2>Fest Promo Audio &amp; Video</h2>
+            <h3>Official Theme Audio</h3>
+            <audio controls>
+                <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+            <h3>Event Teaser Video</h3>
+            <video width="320" height="240" controls>
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </section>
+
+        <section id="schedule">
+            <h2>Event Schedule</h2>
+            <table border="1" cellpadding="8" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>Event Name</th>
+                        <th>Date</th>
+                        <th>Timing</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Inauguration Ceremony</td>
+                        <td>10th January 2027</td>
+                        <td>10:00 AM - 11:30 AM</td>
+                    </tr>
+                    <tr>
+                        <td>Code Sprint Hackathon</td>
+                        <td>10th January 2027</td>
+                        <td>12:00 PM - 04:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Web Design Challenge</td>
+                        <td>11th January 2027</td>
+                        <td>10:30 AM - 01:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Cultural Night &amp; Prize Distribution</td>
+                        <td>11th January 2027</td>
+                        <td>05:00 PM - 08:30 PM</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Rungta International Skills University, Bhilai.</p>
+    </footer>
+
+</body>
+</html>
