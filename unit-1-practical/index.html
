@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashum Kumar - Personal Profile</title>
+</head>
+<body>
+
+    <header>
+        <h1>Ashum Kumar</h1>
+        <p>B.Tech CSE Student | Web Development Learner</p>
+        <nav>
+            <a href="#introduction">Introduction</a> |
+            <a href="#education">Education</a> |
+            <a href="#interests">Interests</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="introduction">
+            <h2>Introduction</h2>
+            <img src="https://via.placeholder.com/150" alt="Profile Photo of Ashum Kumar" width="150" height="150">
+            <p>Hello! My name is Ashum Kumar. I am pursuing a Bachelor of Technology in Computer Science &amp; Engineering (Section B2) at Rungta International Skills University, Bhilai. I enjoy learning HTML, CSS, JavaScript, and Python.</p>
+        </section>
+
+        <section id="education">
+            <h2>Educational Qualifications</h2>
+            <table border="1" cellpadding="8" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>Qualification</th>
+                        <th>Institution / Board</th>
+                        <th>Year</th>
+                        <th>Status / Grade</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>B.Tech (CSE)</td>
+                        <td>Rungta International Skills University, Bhilai</td>
+                        <td>2026 - Present</td>
+                        <td>Pursuing</td>
+                    </tr>
+                    <tr>
+                        <td>12th (Higher Secondary)</td>
+                        <td>State / Central Board</td>
+                        <td>2025</td>
+                        <td>Passed</td>
+                    </tr>
+                    <tr>
+                        <td>10th (High School)</td>
+                        <td>State / Central Board</td>
+                        <td>2023</td>
+                        <td>Passed</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="interests">
+            <h2>Interests</h2>
+            <ul>
+                <li>Web Development (HTML, CSS, JavaScript)</li>
+                <li>Python Programming &amp; Game Development (Pygame)</li>
+                <li>Competitive Exam Preparation</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Useful Links &amp; Contact</h2>
+            <p>
+                Visit my <a href="https://github.com/ashumkr9835-del" target="_blank" rel="noopener noreferrer">GitHub Profile</a><br>
+                Learn coding on <a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">MDN Web Docs</a><br>
+                Email me: <a href="mailto:ashumkumar@example.com">ashumkumar@example.com</a>
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Ashum Kumar | ERP ID: RU-26-02959</p>
+    </footer>
+
+</body>
+</html>
