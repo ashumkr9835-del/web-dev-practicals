@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Showcase Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>TechGadgets Store</h1>
+        <p>Best Accessories for Students &amp; Developers</p>
+    </header>
+
+    <main class="product-grid">
+        <article class="card">
+            <span class="badge">SALE</span>
+            <img src="https://via.placeholder.com/300x200?text=Wireless+Mouse" alt="Wireless Mouse">
+            <h2>Wireless Mouse</h2>
+            <p class="price">₹699</p>
+            <p class="desc">Ergonomic design with silent clicks and long battery life.</p>
+            <button>Buy Now</button>
+        </article>
+
+        <article class="card">
+            <img src="https://via.placeholder.com/300x200?text=Mechanical+Keyboard" alt="Mechanical Keyboard">
+            <h2>Mechanical Keyboard</h2>
+            <p class="price">₹2,499</p>
+            <p class="desc">Backlit RGB keyboard ideal for fast coding and typing.</p>
+            <button>Buy Now</button>
+        </article>
+
+        <article class="card">
+            <span class="badge">HOT</span>
+            <img src="https://via.placeholder.com/300x200?text=USB-C+Hub" alt="USB-C Hub">
+            <h2>USB-C Hub</h2>
+            <p class="price">₹1,199</p>
+            <p class="desc">5-in-1 adapter with HDMI, USB 3.0, and SD card reader.</p>
+            <button>Buy Now</button>
+        </article>
+
+        <article class="card">
+            <img src="https://via.placeholder.com/300x200?text=Laptop+Stand" alt="Laptop Stand">
+            <h2>Aluminum Laptop Stand</h2>
+            <p class="price">₹899</p>
+            <p class="desc">Adjustable height stand for better posture and cooling.</p>
+            <button>Buy Now</button>
+        </article>
+    </main>
+
+</body>
+</html>
